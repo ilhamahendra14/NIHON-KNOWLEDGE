@@ -1,0 +1,6 @@
+.\release 0.2.3
+
+exclude backup:
+node_modules\
+src-tauri\target\
+scratch\tts_test\target\
